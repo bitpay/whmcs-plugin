@@ -1,7 +1,7 @@
 {
     "schema": "1.0",
     "type": "whmcs-gateways",
-    "name": "BitPayCheckout",
+    "name": "bitpaycheckout",
     "license": "MIT",
     "category": "payments",
     "description": {
