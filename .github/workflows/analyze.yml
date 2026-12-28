@@ -2,6 +2,9 @@ name: Analyze
 
 on: [push, pull_request]
 
+permissions:
+  contents: read
+
 jobs:
   phpcs:
     runs-on: ubuntu-22.04
